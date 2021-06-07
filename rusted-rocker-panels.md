@@ -6,6 +6,29 @@
 - https://www.youtube.com/watch?v=Zz5ddkehMIk (good as reference to see what's under)
 
 ### Tools & Supplies
-#### Tools
-
-#### Supplies:
+```
+Go over: miata body repair data sheet    
+Amazon miata the list    
+YouTube Videos 
+Angle cutter and jacket/shirt
+Flux welder (Hobart, Lincoln, Miller, Eastwood).
+Home Depot Flux (select 700gs for 115 welders)
+Mask
+Gloves
+Spot weld 
+cutter
+Angle grinder wheel and wire brushSheet 
+sheetmetal 18 gauge
+POR15 rust inhibitor
+POR15 41418
+Advance auto parts:Weld thru primer w zinc (SEM 40773)
+File
+Shoe box cardboard
+Paper
+Sharpie
+Sand paper: 80,120,220,320
+Pointers: 
+plug welds first, butt weld last;
+Plug weld hole diameter 5/16 (> 3/16”)
+How to achieve texturized finish?
+```
