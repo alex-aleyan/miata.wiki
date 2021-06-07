@@ -14,6 +14,5 @@
     - Radiator Hoses + Coolant
     - PS fluid
     - Brake fluid
-    - serpentine belt
-- A/C Retrofit R12 to R134
-    - 
+    - serpentine belt.
+- Retrofitting A/C from R12 to R134
