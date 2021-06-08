@@ -11,7 +11,7 @@ Go over: miata body repair data sheet    
 Amazon miata the list    
 YouTube Videos 
 Angle cutter and jacket/shirt
-Flux welder (Hobart, Lincoln, Miller, Eastwood https://www.eastwood.com/mig-welder-110vac-135a-output.html).
+Flux welder (Hobart, Lincoln, Miller, Eastwood MIG Welder 110VAC/ 135A Output https://www.eastwood.com/mig-welder-110vac-135a-output.html).
 Home Depot Flux (select 700gs for 115 welders)
 Mask
 Jacket
