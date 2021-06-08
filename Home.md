@@ -1,7 +1,7 @@
 - Battery
     - Bracket $30.99
     - Tray $17.99
-    - AGM Battery (Deka $126, Westco $129):
+    - AGM Battery (Deka $126, Westco $129, Marathon $140):
         - [Mazda MIATA Battery Item #: MAR-8AM-U1R](https://www.batterymart.com/p-12v-mazda-miata-battery.html)
 - Windshield Sun Deflector $30
 - Wiper Blades $35
