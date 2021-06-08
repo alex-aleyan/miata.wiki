@@ -6,28 +6,37 @@
 - https://www.youtube.com/watch?v=Zz5ddkehMIk (good as reference to see what's under)
 
 ### Tools & Supplies
-```
-Go over: miata body repair data sheet    
-Amazon miata the list    
-YouTube Videos 
-Angle cutter and jacket/shirt
-Flux welder (Hobart, Lincoln, Miller, Eastwood MIG Welder 110VAC/ 135A Output https://www.eastwood.com/mig-welder-110vac-135a-output.html).
-Home Depot Flux (select 700gs for 115 welders)
-Mask
-Jacket
-Gloves
-Welding Blanket
-Spot weld cutter
-Angle grinder wheel, wire brush, eastwood Poly-X Paint & RustRemoval Disc 7in Cup
-Sheet metal 18 gauge
-POR15 rust inhibitor
-POR15 41418
-Advance auto parts:Weld thru primer w zinc (SEM 40773)
-File
-Shoe box cardboard
-Paper
-Sharpie
-Sand paper: 80,120,220,320
+- Go over: 
+    - miata body workshop manual    
+    - the miata wishlist on amazon  
+    - YouTube Videos 
+- Tools
+    - Miata rocker panel ($110)
+    - Angle cutter
+    - Welding tools/supplies:
+        - Flux welder 
+            - [Eastwood MIG Welder 110VAC/ 135A Output](https://www.eastwood.com/mig-welder-110vac-135a-output.html).
+            - [Handler® 125 MIG Welder](https://www.hobartwelders.com/equipment/welders/mig-gmaw/handler-125-mig-welder-m00211)
+        - Flux (select 700gs for 115 welders)
+        - Mask
+        - Jacket
+        - Gloves
+        - Welding Blanket
+        - Spot weld cutter
+        - Sheet metal 18 gauge for practicing.
+    - File (flat, round, triangular)
+    - wire brush 
+    - Angle grinder cut wheel
+    - Angle grinder stripping wheel
+    - eastwood Poly-X Paint
+    - eastwood RustRemoval Disc 7in Cup
+    - POR15 rust inhibitor
+    - POR15 41418
+    - Weld thru primer w zinc (SEM 40773; Advance auto parts: )
+    - Sand paper: 80,120,220,320
+    - Shoe box cardboard.
+    - Paper.
+    - Sharpie.
 
 Pointers: 
 plug welds first, butt weld last;
