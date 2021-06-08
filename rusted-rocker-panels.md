@@ -15,14 +15,14 @@
     - Angle cutter
     - Welding tools/supplies:
         - Flux welder 
-            - [Eastwood MIG Welder 110VAC/ 135A Output](https://www.eastwood.com/mig-welder-110vac-135a-output.html).
-            - [Handler® 125 MIG Welder](https://www.hobartwelders.com/equipment/welders/mig-gmaw/handler-125-mig-welder-m00211)
+            - [$320 Eastwood MIG Welder 110VAC/ 135A Output](https://www.eastwood.com/mig-welder-110vac-135a-output.html).
+            - [$335 Handler® 125 MIG Welder](https://www.hobartwelders.com/equipment/welders/mig-gmaw/handler-125-mig-welder-m00211)
         - Flux (select 700gs for 115 welders)
-        - Mask
-        - Jacket
-        - Gloves
-        - Welding Blanket
-        - Spot weld cutter
+        - $80 Helmet 
+        - $30 Jacket
+        - $20 Gloves
+        - $40 Welding Blanket
+        - $20 Spot weld cutter
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
     - wire brush 
