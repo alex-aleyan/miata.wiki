@@ -15,8 +15,8 @@ Flux welder (Hobart, Lincoln, Miller, Eastwood).
 Home Depot Flux (select 700gs for 115 welders)
 Mask
 Gloves
-Spot weld 
-cutter
+welding blanket
+Spot weld cutter
 Angle grinder wheel and wire brushSheet 
 sheetmetal 18 gauge
 POR15 rust inhibitor
