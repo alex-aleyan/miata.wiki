@@ -40,6 +40,7 @@
     - Metal Prep:
         - [POR-15® Metal Prep 40204](https://por15.com/products/metal-prep?_pos=1&_sid=a8acdc94a&_ss=r)
     - weld thru primer:
+        - [Medallion Etch-Weld Primer RS-512-EXT](https://nationalautobodywholesalers.com/product/rs-512-mig-weld-aerosol-primer/)
         - [U-POL WELD#2 WELD THROUGH PRIMER](https://www.u-pol.com/us/en/product/premium-aerosols/aerosols/premium-aerosols/weld2-weld-through-primer#.YMDvi_lKjFQ)
         - [SEM ZINCWELD™ 40773](https://www.semproducts.com/product/zincweldtm)
         - [duplicolor](https://www.duplicolor.com/product/weld-through-cold-galvanized-primer/)
