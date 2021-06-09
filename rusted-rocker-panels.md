@@ -37,6 +37,7 @@
     - Metal Prep:
         - [POR-15® Metal Prep 40204](https://por15.com/products/metal-prep?_pos=1&_sid=a8acdc94a&_ss=r)
     - weld thru primer:
+        - [SEM ZINCWELD™ 40773](https://www.semproducts.com/product/zincweldtm)
         - [duplicolor](https://www.duplicolor.com/product/weld-through-cold-galvanized-primer/)
         - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
         - [POR-15® WELD-THRU PRIMER 41418](https://por15.com/collections/primer/products/weld-thru-primer)
