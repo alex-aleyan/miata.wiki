@@ -32,10 +32,10 @@
     - eastwood RustRemoval Disc 7in Cup
     - POR15 rust inhibitor
     - Metal Cleaner/Degreaser:
-        - [40104](https://por15.com/products/cleaner-degreaser?_pos=1&_sid=8a1481764&_ss=r)
+        - [POR-15® Cleaner Degreaser 40104](https://por15.com/products/cleaner-degreaser?_pos=1&_sid=8a1481764&_ss=r)
     - weld thru primer:
         - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
-        - [POR15 41418](https://por15.com/collections/primer/products/weld-thru-primer)
+        - [POR-15® WELD-THRU PRIMER 41418](https://por15.com/collections/primer/products/weld-thru-primer)
     - Weld thru primer w zinc (SEM 40773; Advance auto parts: )
     - Sand paper: 80,120,220,320
     - Shoe box cardboard.
