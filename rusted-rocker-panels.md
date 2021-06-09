@@ -1,4 +1,5 @@
 ### References
+- [READ THIS THREAD!!!](http://www.spiuserforum.com/index.php?threads/another-weld-through-primer-thread.5804/]
 - https://www.youtube.com/watch?v=wVWl3ynXlJk&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=3
 - https://www.youtube.com/watch?v=AIWnygcnGBY&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=10
 - https://www.youtube.com/watch?v=aj5Rux3fS9g&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=15
