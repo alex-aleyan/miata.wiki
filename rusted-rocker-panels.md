@@ -25,7 +25,8 @@
         - $20 Spot weld cutter
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
-    - wire brush 
+    - Right angle.
+    - Wire brush wheel.
     - Angle grinder cut wheel
     - Angle grinder stripping wheel
     - eastwood Poly-X Paint
@@ -36,6 +37,7 @@
     - Metal Prep:
         - [POR-15® Metal Prep 40204](https://por15.com/products/metal-prep?_pos=1&_sid=a8acdc94a&_ss=r)
     - weld thru primer:
+        - [duplicolor](https://www.duplicolor.com/product/weld-through-cold-galvanized-primer/)
         - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
         - [POR-15® WELD-THRU PRIMER 41418](https://por15.com/collections/primer/products/weld-thru-primer)
     - Weld thru primer w zinc (SEM 40773; Advance auto parts: )
