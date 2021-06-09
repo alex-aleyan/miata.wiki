@@ -1,5 +1,4 @@
 ### References
-- [READ THIS THREAD!!!](http://www.spiuserforum.com/index.php?threads/another-weld-through-primer-thread.5804/]
 - https://www.youtube.com/watch?v=wVWl3ynXlJk&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=3
 - https://www.youtube.com/watch?v=AIWnygcnGBY&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=10
 - https://www.youtube.com/watch?v=aj5Rux3fS9g&list=PLrAD71IQv85dVLe7xV1DHTjxcOYlZXnbV&index=15
@@ -39,7 +38,7 @@
         - [POR-15® Cleaner Degreaser 40104](https://por15.com/products/cleaner-degreaser?_pos=1&_sid=8a1481764&_ss=r)
     - Metal Prep:
         - [POR-15® Metal Prep 40204](https://por15.com/products/metal-prep?_pos=1&_sid=a8acdc94a&_ss=r)
-    - weld thru primer:
+    - weld thru primer ([READ THIS THREAD and consider using epoxy primer isntead!!!)](http://www.spiuserforum.com/index.php?threads/another-weld-through-primer-thread.5804/)(:
         - [Medallion Etch-Weld Primer RS-512-EXT](https://nationalautobodywholesalers.com/product/rs-512-mig-weld-aerosol-primer/)
         - [U-POL WELD#2 WELD THROUGH PRIMER](https://www.u-pol.com/us/en/product/premium-aerosols/aerosols/premium-aerosols/weld2-weld-through-primer#.YMDvi_lKjFQ)
         - [SEM ZINCWELD™ 40773](https://www.semproducts.com/product/zincweldtm)
