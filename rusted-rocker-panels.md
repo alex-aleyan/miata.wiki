@@ -31,7 +31,9 @@
     - eastwood Poly-X Paint
     - eastwood RustRemoval Disc 7in Cup
     - POR15 rust inhibitor
-    - POR15 41418
+    - weld thru primer:
+        - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
+        - [POR15 41418](https://por15.com/collections/primer/products/weld-thru-primer)
     - Weld thru primer w zinc (SEM 40773; Advance auto parts: )
     - Sand paper: 80,120,220,320
     - Shoe box cardboard.
