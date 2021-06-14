@@ -1,3 +1,6 @@
+### 
+- [exactly what I was planning for this car](https://mazdaroadster.net/showthread.php?13285-91BRG-s-91-BRG-quot-91BRG-quot)
+### Parts and Upgrades
 - Battery
     - Bracket $30.99
     - Tray $17.99
