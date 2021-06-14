@@ -23,4 +23,5 @@
     - Brake fluid
     - serpentine belt.
 - Retrofitting A/C from R12 to R134
-- Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem. 
+- Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
+    - bbs mahle 14x6 4x100 et+13
