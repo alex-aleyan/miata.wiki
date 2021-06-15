@@ -41,14 +41,13 @@
         - [POR-15® Metal Prep 40204](https://por15.com/products/metal-prep?_pos=1&_sid=a8acdc94a&_ss=r)
     - Rust inhibitor (Rust Preventive Coating):
         - [POR-15 Rust Preventive Coating](https://por15.com/products/rust-preventive-coating?variant=39607018979495)
-    - weld thru primer ([READ THIS THREAD and consider using epoxy primer instead!!!)](http://www.spiuserforum.com/index.php?threads/another-weld-through-primer-thread.5804/)(:
+    - Weld-Thru Primer with zinc ([READ THIS THREAD and consider using epoxy primer instead!!!)](http://www.spiuserforum.com/index.php?threads/another-weld-through-primer-thread.5804/)(:
         - [Medallion Etch-Weld Primer RS-512-EXT](https://nationalautobodywholesalers.com/product/rs-512-mig-weld-aerosol-primer/)
         - [U-POL WELD#2 WELD THROUGH PRIMER](https://www.u-pol.com/us/en/product/premium-aerosols/aerosols/premium-aerosols/weld2-weld-through-primer#.YMDvi_lKjFQ)
         - [SEM ZINCWELD™ 40773](https://www.semproducts.com/product/zincweldtm)
         - [duplicolor](https://www.duplicolor.com/product/weld-through-cold-galvanized-primer/)
         - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
         - [POR-15® WELD-THRU PRIMER 41418](https://por15.com/collections/primer/products/weld-thru-primer)
-    - Weld0-Thru primer w zinc (SEM 40773; Advance auto parts: )
     - Sand paper: 80,120,220,320
     - Shoe box cardboard.
     - Paper.
