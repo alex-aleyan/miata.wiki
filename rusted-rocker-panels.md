@@ -18,7 +18,7 @@
     - Welding tools/supplies:
         - Flux welder 
             - [$320 Eastwood MIG Welder 110VAC/ 135A Output](https://www.eastwood.com/mig-welder-110vac-135a-output.html).
-            - [$335 Handler® 125 MIG Welder](https://www.hobartwelders.com/equipment/welders/mig-gmaw/handler-125-mig-welder-m00211)
+            - [$335 Hobart Handler® 125 MIG Welder](https://www.hobartwelders.com/equipment/welders/mig-gmaw/handler-125-mig-welder-m00211)
         - Flux (select 700gs for 115 welders)
         - $80 Helmet 
         - $30 Jacket
