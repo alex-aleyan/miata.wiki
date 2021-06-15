@@ -32,9 +32,7 @@
     - Wire brush wheel.
     - Angle grinder cut wheel
     - Angle grinder stripping wheel
-    - eastwood Poly-X Paint
     - eastwood RustRemoval Disc 7in Cup
-    - POR15 rust inhibitor
     - Metal Cleaner/Degreaser:
         - [POR-15® Cleaner Degreaser 40104](https://por15.com/products/cleaner-degreaser?_pos=1&_sid=8a1481764&_ss=r)
     - Metal Prep:
