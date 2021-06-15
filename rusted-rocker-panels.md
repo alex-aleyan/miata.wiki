@@ -48,7 +48,7 @@
         - [duplicolor](https://www.duplicolor.com/product/weld-through-cold-galvanized-primer/)
         - [Eastwood Self Etching Weld thru Primer](https://www.eastwood.com/ew-self-etching-weld-thru-primer-16-1-oz-aero.html)
         - [POR-15® WELD-THRU PRIMER 41418](https://por15.com/collections/primer/products/weld-thru-primer)
-    - Weld thru primer w zinc (SEM 40773; Advance auto parts: )
+    - Weld0-Thru primer w zinc (SEM 40773; Advance auto parts: )
     - Sand paper: 80,120,220,320
     - Shoe box cardboard.
     - Paper.
