@@ -28,10 +28,10 @@
         - $20 Spot weld cutter
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
-    - Right angle.
-    - Wire brush wheel.
-    - Angle grinder cut wheel
-    - Angle grinder stripping wheel
+    - Right angle grinder:
+        - Angle grinder stripping wheel.
+        - Wire brush wheel.
+        - Angle grinder cut wheel.
     - Cleaning and stripping
         - [Eastwood RustRemoval Disc 4in Cup](https://www.eastwood.com/poly-xpaint-rustremoval-disc-4-in-cup-style.html)
         - [4 1/2in Cleaning/Stripping Disc System](https://www.eastwood.com/4-1-2in-cleaning-stripping-disc-system.html?gclid=EAIaIQobChMIvLKdsr-Z8QIVKGpvBB3Uzgt9EAQYBSABEgISrfD_BwE)
