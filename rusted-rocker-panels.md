@@ -13,9 +13,8 @@
     - miata body workshop manual    
     - the miata wishlist on amazon  
     - YouTube Videos 
-- Tools
+- Tools & Materials
     - Miata rocker panel ($110)
-    - Angle cutter
     - Welding tools/supplies:
         - Flux welder 
             - [$320 Eastwood MIG Welder 110VAC/ 135A Output](https://www.eastwood.com/mig-welder-110vac-135a-output.html).
