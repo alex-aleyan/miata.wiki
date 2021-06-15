@@ -32,7 +32,9 @@
     - Wire brush wheel.
     - Angle grinder cut wheel
     - Angle grinder stripping wheel
-    - eastwood RustRemoval Disc 7in Cup
+    - Cleaning and stripping
+        - [Eastwood RustRemoval Disc 4in Cup](https://www.eastwood.com/poly-xpaint-rustremoval-disc-4-in-cup-style.html)
+        - [4 1/2in Cleaning/Stripping Disc System](https://www.eastwood.com/4-1-2in-cleaning-stripping-disc-system.html?gclid=EAIaIQobChMIvLKdsr-Z8QIVKGpvBB3Uzgt9EAQYBSABEgISrfD_BwE)
     - Metal Cleaner/Degreaser:
         - [POR-15® Cleaner Degreaser 40104](https://por15.com/products/cleaner-degreaser?_pos=1&_sid=8a1481764&_ss=r)
     - Metal Prep:
