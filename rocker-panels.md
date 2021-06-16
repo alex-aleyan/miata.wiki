@@ -43,11 +43,11 @@
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
             - wheel types
-                - stock removal wheel (.25" thick wheel).
-                - flapper wheel (preping, polishing, blending).
-                - grinding wheel (used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
-                - wire wheel (rust removal).
                 - cutting wheel.
+                - grinding wheel (used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
+                - [stock removal wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/rag-stock-removal) (used prior flapper wheel).
+                - flapper wheel (preping, polishing, blending).
+                - wire wheel (rust removal).
             - wheel mounting:
                 - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
                 - ferrule goes under the wheel (between the wheel and the grinder)
