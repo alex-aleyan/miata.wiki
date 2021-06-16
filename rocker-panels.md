@@ -45,11 +45,12 @@
             - pay attention to the wear pattern on the wheel on grinding wheels (the width of the wear line should be almost the same as the thickness of the disc) and disregard if looks funky.
             - wheel types:
                 - **cutting wheel**.
-                - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) (same as hard rock? used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
+                - hard rock wheel.
+                - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) ( used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
                 - **flap disk wheel** (preping, polishing, blending).
                 - **wire wheel** (rust removal).
-                    - bid profile wire wheel
-                    - 
+                    - "bid profile wire" wheel (for grooves and slag removal!!!)
+                    - "cup brush wire" wheel ()
             - wheel mounting:
                 - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
                 - ferrule goes under the wheel (between the wheel and the grinder)
