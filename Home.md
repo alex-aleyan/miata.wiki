@@ -25,6 +25,6 @@
 - Retrofitting A/C from R12 to R134
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
-    - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm
+    - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
         - https://www.good-win-racing.com/Mazda-Performance-Part/61-04174.html
         - https://www.good-win-racing.com/Mazda-Performance-Part/61-0417.html
