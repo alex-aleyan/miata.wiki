@@ -51,6 +51,9 @@
                 - grinding wheel (used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
                 - wire wheel (rust removal).
                 - cutting wheel.
+            - wheel mounting:
+                - ferrule goes under the wheel (between the wheel and the grinder)
+                - raised side of the locking nut goes against the wheel.
         - Angle grinder stripping wheel.
         - Wire brush wheel.
         - Angle grinder cut wheel.
