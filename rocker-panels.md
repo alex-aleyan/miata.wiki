@@ -48,7 +48,7 @@
             - wheel types
                 - stock removal wheel (.25" thick wheel).
                 - flapper wheel (preping, polishing, blending).
-                - grinding wheel (used to take off large amounts offf of the surface; can also cut when indicated as 90* use as well).
+                - grinding wheel (used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
                 - wire wheel (rust removal).
                 - cutting wheel.
         - Angle grinder stripping wheel.
