@@ -27,37 +27,39 @@
         - $20 Spot weld cutter
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
-    - Right angle grinder:
-        - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
-        - ferrule/bushing (different type of bushing/nut per different wheel.
-        - wheel notes:
-            - Dispose of the wheel if:
-                - if the wheel got **wet**.
-                - if the wheel got **rust** on the **central hub**.
-                - if the cutoff wheel got **nicks, grooves, damaged**.
-            - when using **type 1** wheel:
-                - Type 1 **guard** (**4.5"**, 5", 6", and 7")  
-                - Type 1 **ferrule** when using type 1 wheel (much thicker than regular ferrule).
-            - wheel sizes: **4.5"**, 5", 6", and 7" 
-            - make sure that on steel, you use the wheel designed for steel.
-            - make sure the wheel rpm rating exceeds the grinder's rpm rating.
-            - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
-            - pay attention to the wear pattern on the wheel on grinding wheels (the width of the wear line should be almost the same as the thickness of the disc) and disregard if looks funky.
-            - wheel types:
-                - **cutting wheel**.
-                - hard rock wheel.
-                - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) ( used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
-                - **flap disk wheel** (preping, polishing, blending).
-                - **wire wheel** (rust removal).
-                    - "bid profile wire" wheel (for grooves and slag removal!!!)
-                    - "cup brush wire" wheel ()
-            - wheel mounting:
-                - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
-                - ferrule goes under the wheel (between the wheel and the grinder)
-                - raised side of the locking nut goes against the wheel.
-        - Angle grinder stripping wheel.
-        - Wire brush wheel.
-        - Angle grinder cut wheel.
+    - Right Angle Grinder:
+        - Purchase **cutting wheel, grinding wheel, flap disk wheel, wire wheel**
+		- Right Angle Grinder Review:
+            - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
+            - ferrule/bushing (different type of bushing/nut per different wheel.
+            - wheel notes:
+                - Dispose of the wheel if:
+                    - if the wheel got **wet**.
+                    - if the wheel got **rust** on the **central hub**.
+                    - if the cutoff wheel got **nicks, grooves, damaged**.
+                - when using **type 1** wheel:
+                    - Type 1 **guard** (**4.5"**, 5", 6", and 7")  
+                    - Type 1 **ferrule** when using type 1 wheel (much thicker than regular ferrule).
+                - wheel sizes: **4.5"**, 5", 6", and 7" 
+                - make sure that on steel, you use the wheel designed for steel.
+                - make sure the wheel rpm rating exceeds the grinder's rpm rating.
+                - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
+                - pay attention to the wear pattern on the wheel on grinding wheels (the width of the wear line should be almost the same as the thickness of the disc) and disregard if looks funky.
+                - wheel types:
+                    - **cutting wheel**.
+                    - hard rock wheel.
+                    - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) ( used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
+                    - **flap disk wheel** (preping, polishing, blending).
+                    - **wire wheel** (rust removal).
+                        - "bid profile wire" wheel (for grooves and slag removal!!!)
+                        - "cup brush wire" wheel ()
+                - wheel mounting:
+                    - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
+                    - ferrule goes under the wheel (between the wheel and the grinder)
+                    - raised side of the locking nut goes against the wheel.
+            - Angle grinder stripping wheel.
+            - Wire brush wheel.
+            - Angle grinder cut wheel.
     - Cleaning and stripping
         - [Eastwood RustRemoval Disc 4in Cup](https://www.eastwood.com/poly-xpaint-rustremoval-disc-4-in-cup-style.html)
         - [4 1/2in Cleaning/Stripping Disc System](https://www.eastwood.com/4-1-2in-cleaning-stripping-disc-system.html?gclid=EAIaIQobChMIvLKdsr-Z8QIVKGpvBB3Uzgt9EAQYBSABEgISrfD_BwE)
