@@ -29,10 +29,10 @@
     - File (flat, round, triangular)
     - Right angle grinder:
         - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
-        - 4.5" 180* guard
+        - 180* guard (**4.5"**, 5", 6", and 7")
         - ferrule/bushing (different type of bushing/nut per different wheel.
         - wheel notes:
-            - Wheel sizes: 4.5", 5", 6", and 7" 
+            - Wheel sizes: **4.5"**, 5", 6", and 7" 
             - make sure that on steel, you use the wheel designed for steel.
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
