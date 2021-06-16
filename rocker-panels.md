@@ -28,6 +28,14 @@
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
     - Right angle grinder:
+        - 4.5" angle grinder rated at 9,000 rpm is the best since it will never exceed the wheel's rpm rating.
+        - 4.5" 180* guard
+        - ferril/bushing (different type of bushing/nut per different wheel.
+        - wheel notes:
+            - make sure that on steel, you use the wheel designed for steel.
+            - make sure the wheel rpm rating exceeds the grinder's rpm rating.
+            - 
+            - 
         - Angle grinder stripping wheel.
         - Wire brush wheel.
         - Angle grinder cut wheel.
