@@ -29,7 +29,8 @@
     - File (flat, round, triangular)
     - Right angle grinder:
         - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
-        - 180* guard (**4.5"**, 5", 6", and 7")
+        - Type 1 guard (**4.5"**, 5", 6", and 7")
+        - Type 1 ferrule (much thicker than regular ferrule; used with type 1 wheels).
         - ferrule/bushing (different type of bushing/nut per different wheel.
         - wheel notes:
             - Dispose of the wheel if:
@@ -52,6 +53,7 @@
                 - wire wheel (rust removal).
                 - cutting wheel.
             - wheel mounting:
+                - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
                 - ferrule goes under the wheel (between the wheel and the grinder)
                 - raised side of the locking nut goes against the wheel.
         - Angle grinder stripping wheel.
