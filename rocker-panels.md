@@ -37,9 +37,11 @@
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
             - wheel types
-                - grinding wheel
-                - cutting wheel
-                - 
+                - stock removal wheel (.25" thick wheel).
+                - flapper wheel (preping, polishing, blending).
+                - grinding wheel (can also cut when indicated as 90* use as well).
+                - wire wheel (rust removal).
+                - cutting wheel.
         - Angle grinder stripping wheel.
         - Wire brush wheel.
         - Angle grinder cut wheel.
