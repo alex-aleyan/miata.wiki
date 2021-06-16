@@ -29,20 +29,16 @@
     - File (flat, round, triangular)
     - Right angle grinder:
         - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
-        - Type 1 guard (**4.5"**, 5", 6", and 7")
-        - Type 1 ferrule (much thicker than regular ferrule; used with type 1 wheels).
         - ferrule/bushing (different type of bushing/nut per different wheel.
         - wheel notes:
             - Dispose of the wheel if:
-                - if the wheel got wet.
-                - if the wheel got rust on the central hub
-                - if the cutoff wheel got nicks, grooves, damaged.
-                - 
-                - 
-                - 
-                - 
-                - 
-            - Wheel sizes: **4.5"**, 5", 6", and 7" 
+                - if the wheel got **wet**.
+                - if the wheel got **rust** on the **central hub**.
+                - if the cutoff wheel got **nicks, grooves, damaged**.
+            - when using **type 1** wheel:
+                - Type 1 **guard** (**4.5"**, 5", 6", and 7")  
+                - Type 1 **ferrule** when using type 1 wheel (much thicker than regular ferrule).
+            - wheel sizes: **4.5"**, 5", 6", and 7" 
             - make sure that on steel, you use the wheel designed for steel.
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
