@@ -50,6 +50,7 @@
                     - hard rock wheel.
                     - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) ( used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
                     - **flap disk wheel** (preping, polishing, blending).
+                    - stripping disc.
                     - **wire wheel** (rust removal).
                         - "bid profile wire" wheel (for grooves and slag removal!!!)
                         - "cup brush wire" wheel ()
@@ -57,9 +58,6 @@
                     - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
                     - ferrule goes under the wheel (between the wheel and the grinder)
                     - raised side of the locking nut goes against the wheel.
-            - Angle grinder stripping wheel.
-            - Wire brush wheel.
-            - Angle grinder cut wheel.
     - Cleaning and stripping
         - [Eastwood RustRemoval Disc 4in Cup](https://www.eastwood.com/poly-xpaint-rustremoval-disc-4-in-cup-style.html)
         - [4 1/2in Cleaning/Stripping Disc System](https://www.eastwood.com/4-1-2in-cleaning-stripping-disc-system.html?gclid=EAIaIQobChMIvLKdsr-Z8QIVKGpvBB3Uzgt9EAQYBSABEgISrfD_BwE)
