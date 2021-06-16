@@ -42,11 +42,12 @@
             - make sure that on steel, you use the wheel designed for steel.
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
-            - wheel types
+            - pay attention to the wear pattern on the wheel and disregard if looks funky.
+            - wheel types:
                 - cutting wheel.
-                - grinding wheel (used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
+                - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) (same as hard rock? used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
                 - [stock removal wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/rag-stock-removal) (used prior flapper wheel).
-                - flapper wheel (preping, polishing, blending).
+                - flap disk wheel (preping, polishing, blending).
                 - wire wheel (rust removal).
             - wheel mounting:
                 - if the wheel has a built-in nut, use the wheel without the ferrule and without the locking nut.
