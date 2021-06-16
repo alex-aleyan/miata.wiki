@@ -42,7 +42,7 @@
             - make sure that on steel, you use the wheel designed for steel.
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
             - make sure to use the appropriate ferrul/bushing, and locking nut pair per a given wheel.
-            - pay attention to the wear pattern on the wheel and disregard if looks funky.
+            - pay attention to the wear pattern on the wheel on grinding wheels (the width of the wear line should be almost the same as the thickness of the disc) and disregard if looks funky.
             - wheel types:
                 - cutting wheel.
                 - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) (same as hard rock? used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
