@@ -28,7 +28,7 @@
         - Sheet metal 18 gauge for practicing.
     - File (flat, round, triangular)
     - Right Angle Grinder:
-        - Purchase **cutting wheel, grinding wheel, flap disk wheel, wire wheel**
+        - Purchase **cutting wheel, grinding wheel, flap disk wheel, wire wheel (bid profile wire, cup brush wire)**
 		- Right Angle Grinder Review:
             - 4.5" angle grinder rated at 9,000 rpm - the best (will never exceed the wheel's rpm rating).
             - ferrule/bushing (different type of bushing/nut per different wheel.
