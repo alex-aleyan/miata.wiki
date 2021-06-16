@@ -32,6 +32,15 @@
         - 180* guard (**4.5"**, 5", 6", and 7")
         - ferrule/bushing (different type of bushing/nut per different wheel.
         - wheel notes:
+            - Dispose of the wheel if:
+                - if the wheel got wet.
+                - if the wheel got rust on the central hub
+                - if the cutoff wheel got nicks, grooves, damaged.
+                - 
+                - 
+                - 
+                - 
+                - 
             - Wheel sizes: **4.5"**, 5", 6", and 7" 
             - make sure that on steel, you use the wheel designed for steel.
             - make sure the wheel rpm rating exceeds the grinder's rpm rating.
@@ -39,7 +48,7 @@
             - wheel types
                 - stock removal wheel (.25" thick wheel).
                 - flapper wheel (preping, polishing, blending).
-                - grinding wheel (can also cut when indicated as 90* use as well).
+                - grinding wheel (used to take off large amounts offf of the surface; can also cut when indicated as 90* use as well).
                 - wire wheel (rust removal).
                 - cutting wheel.
         - Angle grinder stripping wheel.
