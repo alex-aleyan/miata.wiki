@@ -46,7 +46,7 @@
             - wheel types:
                 - cutting wheel.
                 - [grinding wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/which-grinding-wheel-should-i-choose) (same as hard rock? used to take off large amounts of metal off of the surface; can also cut when indicated as 90* use as well).
-                - [stock removal wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/rag-stock-removal) (used prior flapper wheel).
+                    - [stock removal wheel](https://www.nortonabrasives.com/en-gb/resources/expertise/rag-stock-removal) (used prior flapper wheel).
                 - flap disk wheel (preping, polishing, blending).
                 - wire wheel (rust removal).
             - wheel mounting:
