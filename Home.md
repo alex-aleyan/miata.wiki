@@ -28,6 +28,7 @@
     - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
         - https://www.good-win-racing.com/Mazda-Performance-Part/61-04174.html
         - https://www.good-win-racing.com/Mazda-Performance-Part/61-0417.html
+        - https://www.good-win-racing.com/Mazda-Performance-Part/61-2586.html
     - Enkei 15x8 RPF1, J+28, 4x100, 54.1mm (Tires: 205/50/15)
         - https://enkei.com/1994-mazda-miata-on-enkei-rpf1/
         - https://www.good-win-racing.com/Mazda-Performance-Part/61-1193RS.html
