@@ -1,7 +1,7 @@
 ### Stores:
+- [Moss miata](https://mossmiata.com/)
 - [treasure coast miata](https://treasurecoastmiata.com/)
 - [planet miata](https://planet-miata.com/)
-- [Moss miata](https://mossmiata.com/)
 - [flyin miata](https://www.flyinmiata.com/)
 - [goodwin racing](https://www.good-win-racing.com/)
 - [go miata](https://www.gomiata.com/)
