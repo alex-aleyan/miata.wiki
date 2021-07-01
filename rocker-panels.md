@@ -8,6 +8,7 @@
 - https://www.cromweld.com/weld-through-primer/
 - https://www.hobartbrothers.com/2016/11/what-to-know-when-welding-primer-coated-steel/
 - MIG Welding Gas setup:
+    - https://www.youtube.com/watch?v=lLRCFx8Iv7o
     - netwelding.com
 
 ### Tools & Supplies
