@@ -7,6 +7,8 @@
 - https://www.youtube.com/watch?v=Zz5ddkehMIk (good as reference to see what's under)
 - https://www.cromweld.com/weld-through-primer/
 - https://www.hobartbrothers.com/2016/11/what-to-know-when-welding-primer-coated-steel/
+- MIG Welding Gas setup:
+    - netwelding.com
 
 ### Tools & Supplies
 - Go over: 
@@ -83,4 +85,5 @@ Pointers:
 plug welds first, butt weld last;
 Plug weld hole diameter 5/16 (> 3/16”)
 How to achieve texturized finish?
+
 ```
