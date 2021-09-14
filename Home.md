@@ -38,6 +38,10 @@
     - Brake fluid
     - serpentine belt.
 - Retrofitting A/C from R12 to R134
+- Seats:
+    - [Luso RCC-MK5](https://www.lusomotors.com/wp-content/uploads/2021/04/MK5-1-768x1024.png)
+    - [Luso RCC-MK3](https://www.lusomotors.com/wp-content/uploads/2021/04/MK3-1-768x1024.png)
+    - [RCC-MAZDA MX5 SEAT MOUNTS](https://www.lusomotors.com/product/rcc-mazda-mx5-seat-mounts-copy/)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
     - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
