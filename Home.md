@@ -49,7 +49,8 @@
         - [shelleyantecol](https://www.shelleyantecol.com)
         - [keystonbros](https://www.keystonbros.com)
     - Shift knobs:
-        - [Nardi Gear Shift (Shifter) Knob - Evolution - Mahogany Wood](https://www.amazon.com/Nardi-Gear-Shift-Shifter-Knob/dp/B00584ZOEK)
+        - [Evolution Line – 3200.00.5000](https://nardi-personal.com/product/evolution-line-3200-00-5000/?filter_category-product=accessories)
+        - [Prestige Line – 3220.50.0000](https://nardi-personal.com/product/prestige-line-3220-50-0000/?filter_category-product=accessories)
     - Steering Wheel:
         - [Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
         - [Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
