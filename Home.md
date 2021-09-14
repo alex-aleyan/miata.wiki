@@ -49,13 +49,13 @@
         - [shelleyantecol](https://www.shelleyantecol.com)
         - [keystonbros](https://www.keystonbros.com)
     - Shift knobs:
-        - [mazda NC10-V8-170F](https://forum.miata.net/vb/archive/index.php/t-478459.html)
+        - [Nardi Teardrop mazda NC10-V8-170F](https://forum.miata.net/vb/archive/index.php/t-478459.html)
             - [same](https://forum.miata.net/vb/showthread.php?t=616730)
-        - [Evolution Line – 3200.00.5000](https://nardi-personal.com/product/evolution-line-3200-00-5000/?filter_category-product=accessories)
-        - [Prestige Line – 3220.50.0000](https://nardi-personal.com/product/prestige-line-3220-50-0000/?filter_category-product=accessories)
+        - [Nardi Evolution Line – 3200.00.5000](https://nardi-personal.com/product/evolution-line-3200-00-5000/?filter_category-product=accessories)
+        - [Nardi Prestige Line – 3220.50.0000](https://nardi-personal.com/product/prestige-line-3220-50-0000/?filter_category-product=accessories)
     - Steering Wheel:
-        - [Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
-        - [Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
+        - [Nardi Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
+        - [Nardi Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
     - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
