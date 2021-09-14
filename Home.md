@@ -45,9 +45,9 @@
 - Interior upholstery:
     - alcantara:
         - [relicate](https://relicate.com/collections/alcantara/products/alcantara-unbacked?variant=28008212070480)
-        - [perroneaero](www.perroneaero.com)
-        - [shelleyantecol](www.shelleyantecol.com)
-        - [keystonbros](www.keystonbros.com)
+        - [perroneaero](https://www.perroneaero.com)
+        - [shelleyantecol](https://www.shelleyantecol.com)
+        - [keystonbros](https://www.keystonbros.com)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
     - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
