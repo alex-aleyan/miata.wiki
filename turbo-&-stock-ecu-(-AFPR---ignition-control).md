@@ -1,5 +1,7 @@
 #### References:
 - https://forum.miata.net/vb/showthread.php?t=544856
+- https://www.drifted.com/miata-turbo-kit/
+- https://www.drifted.com/miata-supercharger/
 
 #### Kits:
 - Turbokits:
