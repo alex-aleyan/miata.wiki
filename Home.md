@@ -54,6 +54,7 @@
         - [Nardi Evolution Line – 3200.00.5000](https://nardi-personal.com/product/evolution-line-3200-00-5000/?filter_category-product=accessories)
         - [Nardi Prestige Line – 3220.50.0000](https://nardi-personal.com/product/prestige-line-3220-50-0000/?filter_category-product=accessories)
     - Steering Wheel:
+        - [Nardi Deep Corn – 5061.33.2000](https://www.amazon.com/Nardi-Steering-Wheel-Classic-5061-33-2000/dp/B007G97MQS/ref=sr_1_12?dchild=1&keywords=nardi+steering+wheel+330mm&qid=1633536068&sr=8-12)
         - [Nardi Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
         - [Nardi Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
             - [amazon](https://www.amazon.com/NARDI-Steering-Mahogany-Spokes-Classic/dp/B008NAU7YS/ref=sr_1_4?dchild=1&keywords=nardi+wooden+steering+wheel&qid=1633535919&sr=8-4)
