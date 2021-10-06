@@ -59,6 +59,8 @@
         - [Nardi Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
         - [Nardi Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
             - [amazon](https://www.amazon.com/NARDI-Steering-Mahogany-Spokes-Classic/dp/B008NAU7YS/ref=sr_1_4?dchild=1&keywords=nardi+wooden+steering+wheel&qid=1633535919&sr=8-4)
+    - Steering Wheel Quick Release:
+        - [NRG Innovations SRK-200CF Quick Release (Black Body/Black Carbon Fiber Ring), gen 2.0](https://www.amazon.com/NRG-Innovations-SRK-200CF-Release-Carbon/dp/B000UWWX7G/ref=pd_day0_2/138-7976613-2284040?pd_rd_w=PyaLd&pf_rd_p=8ca997d7-1ea0-4c8f-9e14-a6d756b83e30&pf_rd_r=04SATW37BN2SCGC0GFTR&pd_rd_r=1c26c823-1791-4688-b75a-9dad494d7a1b&pd_rd_wg=tWpIM&pd_rd_i=B000UWWX7G&psc=1)
     - Gloves:
         - [etsy](https://www.etsy.com/listing/553711048/mens-car-driving-gloves-soft-italian?ref=pla_sameshop_listing_top-1)
         - [theoutlierman crazy price](https://www.theoutlierman.com/collections/driving-gloves-for-men/products/authentic-race-mk2-leather-driving-gloves-british-green-cognac)
