@@ -60,7 +60,8 @@
         - [Nardi Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
             - [amazon](https://www.amazon.com/NARDI-Steering-Mahogany-Spokes-Classic/dp/B008NAU7YS/ref=sr_1_4?dchild=1&keywords=nardi+wooden+steering+wheel&qid=1633535919&sr=8-4)
     - Gloves:
-        - [theoutlierman](https://www.theoutlierman.com/collections/driving-gloves-for-men/products/authentic-race-mk2-leather-driving-gloves-british-green-cognac)
+        - [etsy](https://www.etsy.com/listing/553711048/mens-car-driving-gloves-soft-italian?ref=pla_sameshop_listing_top-1)
+        - [theoutlierman crazy price](https://www.theoutlierman.com/collections/driving-gloves-for-men/products/authentic-race-mk2-leather-driving-gloves-british-green-cognac)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
     - Enkei 14x7 RPF1, J+28, 4x100, 54.1mm (Tires: 185/60/14, 195/60/14, 205/55/14 and 225/50/14)
