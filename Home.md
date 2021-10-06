@@ -56,6 +56,7 @@
     - Steering Wheel:
         - [Nardi Deep Corn – 5069.33.2000](https://nardi-personal.com/product/5069-33-2000/?filter_category-product=steering-wheels)
         - [Nardi Deep Corn – 5069.35.2000](https://nardi-personal.com/product/deep-corn-5069-35-2000/?filter_category-product=steering-wheels)
+            - [amazon](https://www.amazon.com/NARDI-Steering-Mahogany-Spokes-Classic/dp/B008NAU7YS/ref=sr_1_4?dchild=1&keywords=nardi+wooden+steering+wheel&qid=1633535919&sr=8-4)
     - Gloves:
         - [theoutlierman](https://www.theoutlierman.com/collections/driving-gloves-for-men/products/authentic-race-mk2-leather-driving-gloves-british-green-cognac)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
