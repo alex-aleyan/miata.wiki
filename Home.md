@@ -26,6 +26,7 @@
         - [$116 DEKA 8AMU1R AGM Deka Gold/A3 Technology 12 Volt 320 CCA/ 400 CA Miata 46A24L](https://labatteries.com/product/00/8amu1r-miata/Deka-8AMU1R-Gold-Series-Automotive-Battery-Miata-46A24L-12-Volt-320-CCA)
         - [$140 Marathon Battery Item #: MAR-8AM-U1R](https://www.batterymart.com/p-12v-mazda-miata-battery.html)
         - [$110 REMY 8AMU1R AGM Mazda Miata Battery](https://remybattery.com/group-size-8amu1r-maza-miata-battery.html)
+        - [Braille B3121](https://braillebattery.com/products/b3121)
 - Windshield Sun Deflector $30
 - Wiper Blades $35
 - Trany:
