@@ -23,7 +23,9 @@
         - 2V31M Westco MX-5 / MX5 Car Battery Replaces S46A24L:
             - [batteryweb](https://www.batteryweb.com/12v31m-westco.html)
             - [batteryplex](http://www.batteryplex.com/miata.cfm)
-        - [$116 DEKA 8AMU1R AGM Deka Gold/A3 Technology 12 Volt 320 CCA/ 400 CA Miata 46A24L](https://labatteries.com/product/00/8amu1r-miata/Deka-8AMU1R-Gold-Series-Automotive-Battery-Miata-46A24L-12-Volt-320-CCA)
+        - DEKA 8AMU1R AGM Deka Gold/A3 Technology 12 Volt 320 CCA/ 400 CA Miata 46A24L
+            - [$116 labatteries](https://labatteries.com/product/00/8amu1r-miata/Deka-8AMU1R-Gold-Series-Automotive-Battery-Miata-46A24L-12-Volt-320-CCA)
+            - [$110 completebattery](https://completebattery.com/index.php/menu/itemdetail/7E7A6DC6-478E-494A-A95E-8BBFC3EF4F76)
         - [$140 Marathon Battery Item #: MAR-8AM-U1R](https://www.batterymart.com/p-12v-mazda-miata-battery.html)
         - [$110 REMY 8AMU1R AGM Mazda Miata Battery](https://remybattery.com/group-size-8amu1r-maza-miata-battery.html)
         - [Braille B3121](https://braillebattery.com/products/b3121)
