@@ -48,6 +48,10 @@
     - [Luso RCC-MK5](https://www.lusomotors.com/wp-content/uploads/2021/04/MK5-1-768x1024.png)
     - [Luso RCC-MK3](https://www.lusomotors.com/wp-content/uploads/2021/04/MK3-1-768x1024.png)
     - [RCC-MAZDA MX5 SEAT MOUNTS](https://www.lusomotors.com/product/rcc-mazda-mx5-seat-mounts-copy/)
+    - Upholstery:
+        - https://www.autotopsdirect.com/Mazda-Miata-Seat-Kit-Replacement-Seat-Covers-p/30-18-mia-00.htm
+        - https://www.carbonmiata.com/shop/mazda-mx-5/na-89-97-mazda-mx-5/interior-parts-na-89-97-mazda-mx-5/leather-items/quilted-seat-covers/
+        - https://www.topmiata.com/product/carbonmiata-striped-seat-covers-for-nbfl/
 - Interior upholstery:
     - Upholstery:
         - [relicate](https://relicate.com/collections/alcantara/products/alcantara-unbacked?variant=28008212070480)
