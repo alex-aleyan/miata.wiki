@@ -52,6 +52,9 @@
         - https://www.autotopsdirect.com/Mazda-Miata-Seat-Kit-Replacement-Seat-Covers-p/30-18-mia-00.htm
         - https://www.carbonmiata.com/shop/mazda-mx-5/na-89-97-mazda-mx-5/interior-parts-na-89-97-mazda-mx-5/leather-items/quilted-seat-covers/
         - https://www.topmiata.com/product/carbonmiata-striped-seat-covers-for-nbfl/
+    - child car seat: 
+        - [RaceQuip Seat Belt Mounting Hardware 7/16-20 Long Eye Bolt, SAE, grade 8 or better](https://www.amazon.com/RaceQuip-700060-Diameter-Long-Hardware/dp/B004QMFK3A/ref=sr_1_5?dchild=1&keywords=seat+belt+eye+bolt+7%2F16+20&qid=1634036574&sr=8-5)
+        - [isofix or Latch Interface Belt Strap](https://www.amazon.com/gp/product/B07WX75XSR/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
 - Interior upholstery:
     - Upholstery:
         - [relicate](https://relicate.com/collections/alcantara/products/alcantara-unbacked?variant=28008212070480)
