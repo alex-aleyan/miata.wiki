@@ -44,6 +44,9 @@
     - Brake fluid
     - serpentine belt.
 - Retrofitting A/C from R12 to R134
+- Roll Bar:
+    - [BOSS FROG Rollbar](https://deftracing.com/miata_parts/index.htm)
+        - [Standard (Maxx won't fit under hard top - must use Standard) Double Hoop Rollbar Stainless Steel](https://deftracing.com/miata_parts/miata_boss_frog_double_hoop_rollbar_standard_stainless.htm)
 - Seats:
     - [Luso RCC-MK5](https://www.lusomotors.com/wp-content/uploads/2021/04/MK5-1-768x1024.png)
     - [Luso RCC-MK3](https://www.lusomotors.com/wp-content/uploads/2021/04/MK3-1-768x1024.png)
