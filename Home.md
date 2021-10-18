@@ -80,7 +80,8 @@
         - Steering Wheel Hub Adapter:
             - [NRG Innovations SRK-160H Hub Adapter](https://www.amazon.com/NRG-Innovations-SRK-160H-Hub-Adapter/dp/B001G0EMG6/ref=pd_bxgy_img_1/138-7976613-2284040?pd_rd_w=3VDu6&pf_rd_p=c64372fa-c41c-422e-990d-9e034f73989b&pf_rd_r=SFN22XTBJ9KYYHZ6QG4W&pd_rd_r=aa25204d-6812-4f9d-92b5-f797d46a78dc&pd_rd_wg=vxof4&pd_rd_i=B001G0EMG6&psc=1)
     - Gloves:
-        - [etsy](https://www.etsy.com/listing/553711048/mens-car-driving-gloves-soft-italian?ref=pla_sameshop_listing_top-1)
+        - [etsy AlpaGlovesHU](https://www.etsy.com/listing/1032345852/driving-gloves-cognak-walnut-deerskin?ref=shop_home_active_136&frs=1&crt=1)
+        - [etsy KucLeatherGoods](https://www.etsy.com/listing/553711048/mens-car-driving-gloves-soft-italian?ref=pla_sameshop_listing_top-1)
         - [theoutlierman crazy price](https://www.theoutlierman.com/collections/driving-gloves-for-men/products/authentic-race-mk2-leather-driving-gloves-british-green-cognac)
 - Wheels (Center Bore 54.1 mm, Bolt Pattern 3x100, Offset +45 thru +25 with 7" wide rim fits w/o problem.
     - bbs mahle 14x6 4x100 et+13
