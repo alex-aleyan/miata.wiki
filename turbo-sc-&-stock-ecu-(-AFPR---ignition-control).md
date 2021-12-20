@@ -2,7 +2,7 @@
 - https://forum.miata.net/vb/showthread.php?t=544856
 - https://www.drifted.com/miata-turbo-kit/
 - https://www.drifted.com/miata-supercharger/
-
+- https://www.mx5nutz.com/threads/greddy-turbo-kit-1-6l-guide.6457/
 #### Kits:
 - Turbo kits:
     - [flyinmiata](https://www.flyinmiata.com/NA/na-1990-97/power/turbochargers/turbo-systems.html)
